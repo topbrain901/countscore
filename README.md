@@ -1,9 +1,5 @@
 # CountScore
 
-[![CI](https://github.com/vemore/countscore/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vemore/countscore/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Flutter](https://img.shields.io/badge/Flutter-3.47.2-blue.svg)](https://flutter.dev/)
-[![Platform](https://img.shields.io/badge/Platform-Android%20|%20Web-green.svg)](https://flutter.dev/)
 
 An offline-first score tracker for card and board games. CountScore is a Flutter client —
 Android and a web PWA — that keeps every game in a local SQLite database and works with no
@@ -157,7 +153,7 @@ tokens, and pluggable LLM providers (Anthropic, AWS Bedrock, Gemini, Mistral). S
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/vemore/countscore.git
+git clone https://github.com/topbrain901/countscore.git
 cd countscore
 ```
 
@@ -452,16 +448,7 @@ whose operator — you — deletes them there.
 standings on the device and hands them to your phone's share sheet (the browser's, in the
 PWA); it sends nothing itself, and they go only where you choose to send them.
 
-The one Android permission the app declares is `INTERNET`, for these two features and
-nothing else. It is unused until you configure a server. The merged release manifest also
-carries `com.vemore.countscore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`, which
-`androidx.core` injects: a signature-level permission private to the app, which lets it
-register its own broadcast receivers without exposing them to other apps. It grants access to
-nothing and sends nothing.
 
-**Privacy Policy**: [privacy_policy.md](privacy_policy.md) for complete details — published
-at https://vemore.github.io/countscore/privacy-policy.html — and
-[PLAY_STORE_DATA_SAFETY.md](PLAY_STORE_DATA_SAFETY.md) for the store declarations.
 
 ## Resources
 
